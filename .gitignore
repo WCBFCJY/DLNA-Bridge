@@ -1,0 +1,10 @@
+.env
+.env.*
+*.zip
+*.sha256
+*.log
+logs/
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
