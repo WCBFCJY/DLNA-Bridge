@@ -1,0 +1,23 @@
+services:
+  dlna-bridge:
+    image: ghcr.io/wcbfcjy/aether:latest
+    container_name: dlna-bridge
+    restart: unless-stopped
+    init: true
+    network_mode: host
+    volumes:
+      - ./:/app
+    cap_drop:
+      - ALL
+    cap_add:
+      - FOWNER
+      - DAC_OVERRIDE
+    environment:
+      - TARGET="192.168.10.50"
+      - SERVER_NIC="192.168.1.10"
+      - CLIENT_NIC="192.168.10.10"
+   #  - IP_PORT_MODE="relay"
+   #  - ALLOW_IPS="192.168.1.20,192.168.1.21"
+   #  - DEBUG="false"
+    security_opt:
+      - no-new-privileges:true
