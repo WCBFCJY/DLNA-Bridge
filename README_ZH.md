@@ -1,6 +1,6 @@
 # DLNA-Bridge
 
-[中文](README_ZH.md) | [English](README.md)
+中文 | [English](README.md)
 
 **DLNA-Bridge** 是一款单文件、零第三方依赖的 DLNA / UPnP 双网卡隔离桥接工具，仅使用 Node.js / Bun 内置模块实现。用于在控制点（用户侧）与上游 DLNA 服务器（媒体服务器或渲染器）位于不同网络或网卡时——例如跨 VLAN、访客或 IoT 隔离网段、多网卡 NAS 宿主机——在无需二层桥接且不泄露双方地址的前提下安全中继。仓库同时配套提供面向通用 Python Docker 镜像的自动引导脚本 [`init.py`](init.py)、[`docker-compose.yml`](docker-compose.yml) 与 SSDP 发现工具 [`tools/dlna-discover.js`](tools/dlna-discover.js)。
 
@@ -230,4 +230,4 @@ node dlna-bridge.test.js
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0.html)
 
-本项目基于 **GNU 通用公共许可证第三版（GPL-3.0）** 发布。完整条款见 [GNU GPL v3 许可证文本](https://www.gnu.org/licenses/gpl-3.0.html)。
+本项目基于 **GNU 通用公共许可证第三版（GPL-3.0-only，仅限第 3 版）** 发布。完整条款见 [GNU GPL v3 许可证文本](https://www.gnu.org/licenses/gpl-3.0.html)。
